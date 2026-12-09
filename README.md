@@ -1,150 +1,136 @@
-<!-- ========== HEADER ========== -->
 <div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=&fontSize=0" width="100%" />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Vedant+Jadhav;Software+Engineer+%7C+India" alt="Typing SVG" />
-  </a>
-
-</div>
-
-<!-- ========== PROFILE VIEWS ========== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vedantjadhav07&label=Profile%20Views&color=58a6ff&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/vedantjadhav07?label=Followers&style=for-the-badge&color=58a6ff&labelColor=0d1117" alt="Followers" />
-</p>
-
----
-
-<!-- ========== ABOUT ME ========== -->
-<h2 align="center">👨‍💻 About Me</h2>
-
-<div align="center">
-
-```txt
-🎓  B.Tech Student & Aspiring Software Engineer from India
-🔭  Currently working on ClassCode
-💡  Passionate about Full-Stack Development & Competitive Programming
-📫  Reach me at vsjadhav1085@gmail.com
-⚡  Fun fact: I debug with console.log and I'm proud of it
-```
-
-</div>
-
----
-
-<!-- ========== CONNECT WITH ME ========== -->
-<h2 align="center">🔗 Connect With Me</h2>
-
-<p align="center">
-  <a href="https://linkedin.com/in/vedant-jadhav-59a6b3329" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="https://instagram.com/vedantj___07" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>&nbsp;
-  <a href="mailto:vsjadhav1085@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
----
-
-<!-- ========== GITHUB STATS ========== -->
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=vedantjadhav07&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantjadhav07&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="41%" alt="Top Languages" />
-
-</div>
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=200&section=header&text=VEDANT%20JADHAV&fontSize=42&fontColor=58A6FF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Header" />
+ 
 <br/>
-
-<div align="center">
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vedantjadhav07&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=ff6e40&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e" width="60%" alt="GitHub Streak" />
-
+ 
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Turning+Ideas+Into+Working+Software;Exploring+Cloud+%26+Backend+Engineering;Always+Learning.+Always+Building" alt="Typing SVG" />
+</a>
+ 
+<br/><br/>
+ 
+<a href="https://linkedin.com/in/vedant-jadhav-59a6b3329">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
+</a>
+<a href="mailto:vsjadhav1085@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-161b22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" />
+</a>
+<a href="https://github.com/vedantjadhav07">
+<img src="https://img.shields.io/badge/GitHub-Follow-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+ 
+<br/><br/>
+ 
+<img src="https://komarev.com/ghpvc/?username=vedantjadhav07&style=flat-square&color=1f6feb&label=PROFILE+VIEWS" alt="Profile Views" />
+ 
 </div>
-
-<br/>
-
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vedantjadhav07&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ff6e40&area=true&area_color=58a6ff&hide_border=true" width="90%" alt="Contribution Graph" />
-
-</div>
-
+ 
 ---
-
-<!-- ========== TROPHIES ========== -->
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<div align="center">
-
-  <img src="https://github-profile-trophy.vercel.app/?username=vedantjadhav07&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" width="90%" alt="Trophies" />
-
-</div>
-
+ 
+## About
+ 
+I'm a Computer Science and Engineering student at **Walchand College of Engineering**, passionate about building practical software solutions and understanding the engineering behind them.
+ 
+My interests lie in full-stack development, backend engineering, cloud infrastructure, and problem-solving.
+ 
+- Currently building **ClassCode**, an online coding platform.
+- Developing full-stack applications and real-world software solutions.
+- Exploring AWS, Docker, CI/CD, and scalable backend architectures.
+- Practising Data Structures and Algorithms.
+- Interested in writing clean, maintainable, and efficient code.
+ 
 ---
-
-<!-- ========== TECH STACK ========== -->
-<h2 align="center">🚀 Tech Stack</h2>
-
+ 
+## Technical Skills
+ 
 <div align="center">
-
-**Languages**
-
+ 
+### Programming Languages
+ 
 <img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,php&theme=dark" alt="Languages" />
-
-<br/><br/>
-
-**Frontend**
-
+ 
+### Frontend Development
+ 
 <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind&theme=dark" alt="Frontend" />
-
-<br/><br/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Backend" />
-
-<br/><br/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,docker,linux,aws,postman,androidstudio&theme=dark" alt="Tools" />
-
+ 
+### Backend & Databases
+ 
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,mysql,postgres&theme=dark" alt="Backend and Databases" />
+ 
+### Cloud, DevOps & Tools
+ 
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,postman,redis&theme=dark" alt="Cloud and Tools" />
+ 
 </div>
-
+ 
 ---
-
-<!-- ========== CODING PROFILES ========== -->
-<h2 align="center">🧠 Coding Profiles</h2>
-
+ 
+## GitHub Analytics
+ 
 <div align="center">
-
-  <!-- LeetCode Stats -->
-  <a href="https://leetcode.com/Vedant_Jadhav_/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/Vedant_Jadhav_?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=10" width="60%" alt="LeetCode Stats" />
-  </a>
-
-  <br/><br/>
-
-  <a href="https://www.codechef.com/users/vedantx_07" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-vedantx__07-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
-  </a>&nbsp;
-  <a href="https://leetcode.com/Vedant_Jadhav_/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Vedant_Jadhav_-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
-
+ 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vedantjadhav07&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantjadhav07&layout=compact&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9" alt="Top Languages" />
+ 
+<br/><br/>
+ 
+<img width="65%" src="https://streak-stats.demolab.com/?user=vedantjadhav07&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+ 
+<br/><br/>
+ 
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vedantjadhav07&bg_color=0d1117&color=58A6FF&line=1f6feb&point=58A6FF&area=true&hide_border=true" alt="Contribution Graph" />
+ 
 </div>
-
+ 
 ---
-
-<!-- ========== SNAKE ANIMATION ========== -->
-
-<!-- ========== FOOTER ========== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+ 
+## Competitive Programming
+ 
+<div align="center">
+ 
+<a href="https://leetcode.com/Vedant_Jadhav_/">
+<img src="https://leetcard.jacoblin.cool/Vedant_Jadhav_?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=10" width="65%" alt="LeetCode Stats" />
+</a>
+ 
+<br/><br/>
+ 
+<a href="https://leetcode.com/Vedant_Jadhav_/">
+<img src="https://img.shields.io/badge/LeetCode-Vedant__Jadhav__-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+</a>
+<a href="https://www.codechef.com/users/vedantx_07">
+<img src="https://img.shields.io/badge/CodeChef-vedantx__07-161b22?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+</a>
+ 
+</div>
+ 
+---
+ 
+## 🐍 Contribution Snake
+ 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedantjadhav07/vedantjadhav07/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vedantjadhav07/vedantjadhav07/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/vedantjadhav07/vedantjadhav07/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+ 
+---
+ 
+## Let's Connect
+ 
+<div align="center">
+ 
+**Open to learning, collaborating, and building impactful software.**
+ 
+<a href="mailto:vsjadhav1085@gmail.com">vsjadhav1085@gmail.com</a>
+ 
+<a href="https://linkedin.com/in/vedant-jadhav-59a6b3329">LinkedIn</a> · <a href="https://github.com/vedantjadhav07">GitHub</a>
+ 
+<br/>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=110&section=footer" width="100%" alt="Footer" />
+ 
+</div>
+ 
